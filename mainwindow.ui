@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>717</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Загальний фон вікна */
+QMainWindow {
+    background-color: #F7F6FB;
+}
+
+/* Робимо Scroll Area невидимою (щоб не було грубої квадратної рамки навколо карток) */
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+/* Фон самого контенту всередині прокрутки */
+QScrollArea &gt; QWidget &gt; QWidget {
+    background-color: transparent;
+}
+
+/* Стиль для верхнього меню */
+QMenuBar {
+    background-color: white;
+    font-size: 14px;
+    border-bottom: 1px solid #E5E3EB;
+}
+
+QMenuBar::item {
+    padding: 6px 12px;
+    background: transparent;
+}
+
+QMenuBar::item:selected {
+    background: #EFEAF4;
+    color: #9D84B7;
+    border-radius: 4px;
+}
+
+QMenu {
+    background-color: white;
+    border: 1px solid #E5E3EB;
+}
+
+QMenu::item:selected {
+    background-color: #9D84B7;
+    color: white;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="scrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>693</width>
+         <height>519</height>
+        </rect>
+       </property>
+       <widget class="QPushButton" name="btnMusic">
+        <property name="geometry">
+         <rect>
+          <x>640</x>
+          <y>10</y>
+          <width>41</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton { background-color: transparent; font-size: 24px; border: none; }
+QPushButton:hover { opacity: 0.7; }</string>
+        </property>
+        <property name="text">
+         <string>🔊</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>717</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu">
+    <property name="title">
+     <string>Меню</string>
+    </property>
+    <addaction name="action"/>
+    <addaction name="action_2"/>
+    <addaction name="action_3"/>
+    <addaction name="action_4"/>
+    <addaction name="action_Exit"/>
+   </widget>
+   <addaction name="menu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="action">
+   <property name="text">
+    <string>Панель адміністратора</string>
+   </property>
+  </action>
+  <action name="action_2">
+   <property name="text">
+    <string>Про програму</string>
+   </property>
+  </action>
+  <action name="action_3">
+   <property name="text">
+    <string>Налаштування </string>
+   </property>
+  </action>
+  <action name="action_4">
+   <property name="text">
+    <string>Звітність</string>
+   </property>
+  </action>
+  <action name="action_Exit">
+   <property name="text">
+    <string>Вихід</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

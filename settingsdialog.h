@@ -1,0 +1,27 @@
+#ifndef SETTINGSDIALOG_H
+#define SETTINGSDIALOG_H
+
+#include <QDialog>
+#include <QSettings>
+
+namespace Ui { class SettingsDialog; }
+
+class SettingsDialog : public QDialog {
+    Q_OBJECT
+
+public:
+    explicit SettingsDialog(QWidget *parent = nullptr);
+    ~SettingsDialog();
+
+private slots:
+    void on_btnColor_clicked();
+    void on_btnSave_clicked();
+
+private:
+    Ui::SettingsDialog *ui;
+    QString accentColor;
+
+    void updateButtonColors();
+};
+
+#endif // SETTINGSDIALOG_H

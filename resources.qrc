@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>fitness.jpg</file>
+        <file>pilates.jpg</file>
+        <file>stretching.jpg</file>
+        <file>yoga.jpg</file>
+        <file>background.mp3</file>
+        <file>excel.png</file>
+        <file>google.png</file>
+        <file>numbers.png</file>
+    </qresource>
+</RCC>
